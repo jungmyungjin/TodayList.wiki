@@ -2,4 +2,4 @@
 
 # 릴리즈 노트
 
-- version 1.0
+- [Release 1.0](https://github.com/jungmyungjin/TodayList/wiki/Release-1.0)
